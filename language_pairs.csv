@@ -1,0 +1,17 @@
+﻿model,mode,language,matched,readable,disagree
+SmolLM2 135M,strict,pcm,120,1,0
+SmolLM2 135M,strict,yo,120,0,0
+SmolLM2 135M,strict,ha,120,0,0
+SmolLM2 135M,strict,ig,120,0,0
+SmolLM2 135M,literal,pcm,120,49,31
+SmolLM2 135M,literal,yo,120,0,0
+SmolLM2 135M,literal,ha,120,0,0
+SmolLM2 135M,literal,ig,120,0,0
+Qwen2.5 0.5B,strict,pcm,120,111,42
+Qwen2.5 0.5B,strict,yo,120,0,0
+Qwen2.5 0.5B,strict,ha,120,0,0
+Qwen2.5 0.5B,strict,ig,120,0,0
+Qwen2.5 0.5B,literal,pcm,120,111,42
+Qwen2.5 0.5B,literal,yo,120,0,0
+Qwen2.5 0.5B,literal,ha,120,0,0
+Qwen2.5 0.5B,literal,ig,120,0,0
