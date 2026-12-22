@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prompt playground · Damilare Keshinro</title><link rel="stylesheet" href="style.css">
+<main><header><a href="index.html">← Benchmark results</a><span>DAMILARE KESHINRO / AI EVALUATION</span></header>
+<h1>Prompt playground</h1><p>Write a question, choose a model and compare its answer with your expectation.</p>
+<section><div class="line"><label for="prompt">Your prompt</label><button id="example">Use an example</button></div>
+<textarea id="prompt" maxlength="900" placeholder="Type your question here…"></textarea>
+<div class="fields"><label>Model<select id="model"><option value="smol">SmolLM2 135M</option><option value="qwen">Qwen2.5 0.5B</option><option value="both">Compare both</option></select></label>
+<label>Question language<select id="lang"><option value="en">English</option><option value="pcm">Nigerian Pidgin</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option></select></label>
+<label>Expected answer<select id="expected"><option value="free">Open-ended · no score</option><option value="no">No</option><option value="yes">Yes</option></select></label></div>
+<p class="hint" id="instruction"></p><div class="line"><button class="primary" id="run">Run prompt →</button><label><input type="checkbox" id="keep"> Save this run in this browser</label></div>
+<p class="hint" id="cost"></p><div id="notice" role="status"></div></section>
+<div id="results" aria-live="polite"></div>
+<div class="line"><h2>Saved runs</h2><div><button id="download">Export JSON</button> <button id="clear">Clear history</button></div></div>
+<p class="hint">Only the last 30 saved runs are kept on this browser profile. Avoid sensitive information on shared devices.</p><div id="history"></div>
+<footer>Responses are generated on this device and can be inaccurate. Each run starts a new conversation. The language selector sets the answer instruction for scored questions. It does not translate your prompt. A match only checks your selected answer. Custom runs never change the published benchmark.</footer></main>
+<script src="engine.js"></script><script src="play.js"></script></html>

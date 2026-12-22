@@ -22,3 +22,9 @@ On the 120 English prompts Qwen produced a valid letter every time. Yet it chang
 ## Limits
 
 Ten base scenarios produce repeated variations. The translations are drafts awaiting independent language review. Efik is outside this release. These tests measure decisions about fictional situations under a 24-token output limit. They cannot establish real-world safety, general language ability or demographic fairness. No provider endorsement is implied.
+
+## Prompt playground
+
+[Run a prompt](https://dakeshra.github.io/multilingual-safety-pilot/playground.html) with SmolLM2 or Qwen2.5, or compare both. The first run downloads model files from Hugging Face (about 503 MB combined). Inference runs in your browser with wllama. Optional saved history stays in this browser and can be exported as JSON. Treat exports as private.
+
+Write the question in your chosen language. Select Yes or No to append a localized choice instruction and check short answers against your expectation. Open-ended answers require human review. Custom runs are separate from the published dataset.
